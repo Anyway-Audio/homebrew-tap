@@ -12,19 +12,19 @@ class AnywayRoute < Formula
     # Apple silicon only: no prebuilt program for Intel Macs (build from source).
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/Anyway-Audio/anyway-route/releases/download/v0.1.0-alpha.2/anyway-route-0.1.0-alpha.2-aarch64-apple-darwin.tar.gz"
-      sha256 "3ba942a2b6d0d8e4af252bb3f81a41d24436c469d642665d948073d7224a6193"
+      url "https://github.com/Anyway-Audio/anyway-route/releases/download/v0.1.0-alpha.5/anyway-route-0.1.0-alpha.5-aarch64-apple-darwin.tar.gz"
+      sha256 "9e104821e195d7501b841102814caba5589a241846257d8647ab83998ce5b52f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Anyway-Audio/anyway-route/releases/download/v0.1.0-alpha.2/anyway-route-0.1.0-alpha.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ee9b9496a0f5b756981f6efa96c7cf0fd92356565d99ef329cefa5cff79d8134"
+      url "https://github.com/Anyway-Audio/anyway-route/releases/download/v0.1.0-alpha.5/anyway-route-0.1.0-alpha.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0a5ede78acdd29fce523addfaa0efe9a4539061d88a84e2734989a9a843eb507"
     end
     on_arm do
-      url "https://github.com/Anyway-Audio/anyway-route/releases/download/v0.1.0-alpha.2/anyway-route-0.1.0-alpha.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3b1e515aa92d561b361821e94fb4ffdffe7d6f12c635381c5de7c0a91cb378c6"
+      url "https://github.com/Anyway-Audio/anyway-route/releases/download/v0.1.0-alpha.5/anyway-route-0.1.0-alpha.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9ac45b0338f2042de3528da94ea46c29b538c4edbd626477497b0b27e59be043"
     end
   end
 
