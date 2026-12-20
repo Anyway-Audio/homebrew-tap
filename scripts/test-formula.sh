@@ -17,6 +17,9 @@ git clone -q "$here" "$tmp/tap"
 cp "$here/Formula/anyway-route.rb" "$tmp/tap/Formula/anyway-route.rb"
 git -C "$tmp/tap" -c user.name=test -c user.email=test@example.com commit -q -am "test" || true
 brew tap anyway-audio/tap "$tmp/tap"
+# Homebrew's tap trust: `brew install anyway-audio/tap/anyway-route` trusts the formula by
+# itself; audit and style before it need it given. (An older Homebrew has no `brew trust`.)
+if brew help trust >/dev/null 2>&1; then brew trust --formula anyway-audio/tap/anyway-route; fi
 brew style anyway-audio/tap/anyway-route
 brew audit --strict --online anyway-audio/tap/anyway-route
 brew install anyway-audio/tap/anyway-route
